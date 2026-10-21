@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orc": {
+      "command": "sh",
+      "args": ["-c", "exec \"$(command -v orc || echo \"$HOME/.skill-manager/bin/cli/orc\")\" mcp"]
+    }
+  }
+}
