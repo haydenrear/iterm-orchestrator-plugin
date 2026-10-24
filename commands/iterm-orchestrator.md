@@ -3,7 +3,7 @@ description: Ask the iTerm orchestrator about every terminal, or hand it a task 
 argument-hint: <question or instruction>
 ---
 
-Use the `orc` MCP tools (list_panes, list_sessions, read_screen, read_transcript, send_to_pane,
+Use the `iterm-orchestrator` MCP tools (list_panes, list_sessions, read_screen, read_transcript, send_to_pane,
 nudge, remind, notify, recover) to handle this request about the other terminals:
 
 $ARGUMENTS

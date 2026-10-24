@@ -1,5 +1,5 @@
 {
-  "name": "orc",
+  "name": "iterm-orchestrator",
   "version": "0.1.0",
-  "description": "The iTerm orchestrator: builds the orc daemon, keeps it running from every Claude Code session, and exposes its tools and /orc command."
+  "description": "The iTerm orchestrator: builds the iterm-orchestrator daemon, keeps it running from every Claude Code session, and exposes its tools and /iterm-orchestrator command."
 }

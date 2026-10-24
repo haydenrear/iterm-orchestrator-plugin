@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "orc": {
+    "iterm-orchestrator": {
       "command": "sh",
-      "args": ["-c", "exec \"$(command -v orc || echo \"$HOME/.skill-manager/bin/cli/orc\")\" mcp"]
+      "args": ["-c", "exec \"$(command -v iterm-orchestrator || echo \"$HOME/.skill-manager/bin/cli/iterm-orchestrator\")\" mcp"]
     }
   }
 }

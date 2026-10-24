@@ -1,18 +1,18 @@
-# orc plugin: installs the `orc` CLI (clone + cargo build of iterm-orchestrator), wires the
-# SessionStart / Stop hooks that keep the daemon alive and feed it, and ships the orc skill.
+# iterm-orchestrator plugin: installs the `iterm-orchestrator` CLI (clone + cargo build of iterm-orchestrator), wires the
+# SessionStart / Stop hooks that keep the daemon alive and feed it, and ships the iterm-orchestrator skill.
 references = [
-  "github:haydenrear/orc-contact",
+  "github:haydenrear/iterm-orchestrator-contact",
 ]
 
 [[cli_dependencies]]
-spec = "skill-script:orc"
-on_path = "orc"
+spec = "skill-script:iterm-orchestrator"
+on_path = "iterm-orchestrator"
 
 [cli_dependencies.install.any]
-script = "install-orc.sh"
-binary = "orc"
+script = "install-iterm-orchestrator.sh"
+binary = "iterm-orchestrator"
 
 [plugin]
-name = "orc"
+name = "iterm-orchestrator"
 version = "0.1.0"
-description = "The iTerm orchestrator: builds the orc daemon, keeps it running from every Claude Code session, and exposes its tools and /orc command."
+description = "The iTerm orchestrator: builds the iterm-orchestrator daemon, keeps it running from every Claude Code session, and exposes its tools and /iterm-orchestrator command."
