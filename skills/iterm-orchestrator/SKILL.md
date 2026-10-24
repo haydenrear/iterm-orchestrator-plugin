@@ -33,7 +33,7 @@ MCP server gives you the same tools; from a shell, the `iterm-orchestrator` CLI.
 | reach the user | `notify`, `send_report` | `iterm-orchestrator notify` |
 | reminder | `remind` | `iterm-orchestrator remind "..." --in 2h` |
 | recovery | `recover` | `iterm-orchestrator recover docker\|iterm\|mac --yes` |
-| run a schedule now | | `iterm-orchestrator run hourly\|daily` |
+| run a schedule now | | `iterm-orchestrator run check\|daily`, `attach`, `doctor`, `disk` |
 
 ## Rules
 
