@@ -2,5 +2,5 @@ skill_references = []
 
 [skill]
 name = "iterm-orchestrator"
-version = "0.1.0"
+version = "0.2.0"
 description = "Operate the iTerm orchestrator from any agent session: panes, sessions, nudges, reminders, recovery."

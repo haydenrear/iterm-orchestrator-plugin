@@ -14,5 +14,5 @@ binary = "iterm-orchestrator"
 
 [plugin]
 name = "iterm-orchestrator"
-version = "0.1.0"
-description = "The iTerm orchestrator: builds the iterm-orchestrator daemon, keeps it running from every Claude Code session, and exposes its tools and /iterm-orchestrator command."
+version = "0.2.0"
+description = "The last lever over your coding agents: builds the iterm-orchestrator daemon and always-on agent, keeps it running from every Claude Code session, and exposes its tools and /iterm-orchestrator command."

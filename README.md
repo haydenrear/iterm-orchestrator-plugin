@@ -17,8 +17,11 @@ iterm-orchestrator install --load          # launchd agent so the daemon also st
 iterm-orchestrator agent                   # talk to the orchestrator
 ```
 
-Schedule: the daemon runs the orchestrator agent every `agent.every_mins` (default 30) with
-`~/.iterm-orchestrator/prompts/scheduled_review.md`. launchd keeps the daemon alive across crashes and
-reboots; the SessionStart hook covers the case where launchd was never loaded.
+The always-on agent: the daemon runs it every hour (`prompts/hourly_check.md`: reopen what a
+restart took, ask about inactive sessions, harvest self-improvement findings, chase dangling PRs
+and issues) and nightly at 21:00 (`prompts/project_review.md` for each registered project, then
+`prompts/daily_rundown.md`, e-mailed). Register projects with `iterm-orchestrator project add <path>`.
+launchd keeps the daemon alive across crashes and reboots; the SessionStart hook covers the case
+where launchd was never loaded.
 
 Layout of `~/.iterm-orchestrator` is documented in `iterm-orchestrator/src/config.rs`.
