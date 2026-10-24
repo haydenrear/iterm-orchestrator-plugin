@@ -17,10 +17,10 @@ iterm-orchestrator install --load          # launchd agent so the daemon also st
 iterm-orchestrator agent                   # talk to the orchestrator
 ```
 
-The always-on agent: the daemon runs it every hour (`prompts/hourly_check.md`: reopen what a
+The always-on agent: the daemon runs one session every 3 hours (`prompts/periodic_check.md`: reopen what a
 restart took, ask about inactive sessions, harvest self-improvement findings, chase dangling PRs
-and issues) and nightly at 21:00 (`prompts/project_review.md` for each registered project, then
-`prompts/daily_rundown.md`, e-mailed). Register projects with `iterm-orchestrator project add <path>`.
+and issues, review disk) and one at 21:00 (`prompts/daily_rundown.md`: per-project reviews, the
+wiki, the rundown). Each is a Remote Control session you can continue from the Claude app. Register projects with `iterm-orchestrator project add <path>`.
 launchd keeps the daemon alive across crashes and reboots; the SessionStart hook covers the case
 where launchd was never loaded.
 

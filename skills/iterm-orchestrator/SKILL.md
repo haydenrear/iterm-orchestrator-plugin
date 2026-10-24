@@ -9,7 +9,7 @@ skill-imports: []
 The last lever over every agent session on this Mac. A daemon (home `~/.iterm-orchestrator`)
 keeps the facts: every iTerm2 pane, a state machine per session, sessions linked to projects
 deduped by GitHub repository (worktrees and clones subsumed), every transcript per project, the
-agenda. An always-on agent runs hourly and nightly at 21:00 to make sure nothing is forgotten:
+agenda. An always-on agent runs one session every 3 hours and one at 21:00 (Remote Control: continue it from the Claude app) to make sure nothing is forgotten:
 sessions lost to a restart, closure decisions, self-improvement harvests, PRs without review,
 issues not opened, dangling dependencies. From any Claude Code session the `iterm-orchestrator`
 MCP server gives you the same tools; from a shell, the `iterm-orchestrator` CLI.
@@ -47,7 +47,8 @@ MCP server gives you the same tools; from a shell, the `iterm-orchestrator` CLI.
 ## The always-on agent
 
 `iterm-orchestrator agent` opens it interactively (cwd `~/.iterm-orchestrator`, instructions in
-`CLAUDE.md`). The daemon runs it headless on the `[[schedule]]` entries in `config.toml`: hourly
-(`prompts/hourly_check.md`) and daily at 21:00 (`prompts/project_review.md` per registered
-project, then `prompts/daily_rundown.md`, e-mailed). Its long-term memory is the git repository
+`CLAUDE.md`). The daemon runs it on the `[[schedule]]` entries in `config.toml`: every 3 hours
+(`prompts/periodic_check.md`, including a disk review) and daily at 21:00
+(`prompts/daily_rundown.md`: per-project reviews, the wiki, the rundown). Each run is a Remote
+Control session you can continue from the Claude app; `iterm-orchestrator attach` takes it over. Its long-term memory is the git repository
 `~/.iterm-orchestrator/self-improvement/` (cross-project wiki, per-project findings, daily rundowns).
